@@ -1,0 +1,88 @@
+import '../models/product.dart';
+
+final products = [
+  Product(
+    id: "1",
+    name: "Nike Air",
+    price: 250000,
+    category: "Nike",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjgvw7lv94VVi6QEVmNtm_GYOM-rS3zejZGUocPAJNXg&s=10",
+  ),
+  Product(
+    id: "2",
+    name: "Adidas Run",
+    price: 200000,
+    category: "Adidas",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6IE_KyxITvAk_BankEduV8mIXH6yvviY6GcsJ26ENhA&s=10",
+  ),
+    Product(
+    id: "3",
+    name: "Puma Clasic",
+    price: 150000,
+    category: "Puma",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY4kaE_x1AOUeV_YZP0JrhOZjKyE3qrmFPjlycWVfkOw&s=10",
+  ),
+    Product(
+    id: "4",
+    name: "Nike Bailleli",
+    price: 450000,
+    category: "Nike",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThwdqy3627q0Mq_4-hVTPdMx72splVz8gZdKfG8EJ88A&s=10",
+  ),
+    Product(
+    id: "5",
+    name: "Nike Flex Train",
+    price: 400000,
+    category: "Nike",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2abPZguRC401-GrWk0HyjYV1iKY237SPvuUJVhoRd4w&s=10",
+  ),
+    Product(
+    id: "6",
+    name: "Nike TN Morado",
+    price: 600000,
+    category: "Nike",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBZKqPiO_2V4T_vXnFU3MQawJDcTOHahQmGCTnBUEUYQ&s=10",
+  ),
+    Product(
+    id: "7",
+    name: "Adidas Flow",
+    price: 700000,
+    category: "Adidas",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9DFbtDNnDG6g-6NIX0PGkDCkXUysojR1Kf-Kmll1G9A&s",
+  ),
+    Product(
+    id: "8",
+    name: "Adidas Superstar ll",
+    price: 300000,
+    category: "Adidas",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsE6TK7DdDhV6JplTrKy01Y8HY-uijiuo5yOADsClRqQ&s=10",
+  ),
+    Product(
+    id: "9",
+    name: "Puma Speedcat",
+    price: 350000,
+    category: "Puma",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQqJujZUbLwOmRGdayluhD57ZCC9cZE_buSOThBTZz5Q&s=10",
+  ),
+    Product(
+    id: "10",
+    name: "Puma Ferrari",
+    price: 800000,
+    category: "Puma",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGm0U2n5pM54vFsFUg7K0AL-EhMNLoLI3pzISxEe2njQ&s=10",
+  ),
+    Product(
+    id: "11",
+    name: "Puma Roma",
+    price: 600000,
+    category: "Puma",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIkwslNA1HxjLdc5XqI9Nmk9ObRpRaCCRAsOKioo02ZQ&s=10",
+  ),
+    Product(
+    id: "12",
+    name: "Puma Shuffle",
+    price: 680000,
+    category: "Puma",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEjnHp7axLNrm1ZRRcwd_X2tU0KA7zVHvo3vPA-CXAJg&s=10",
+  ),
+];
